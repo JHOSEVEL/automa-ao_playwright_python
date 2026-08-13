@@ -14,7 +14,7 @@ Os testes rodam contra o [Sauce Demo](https://www.saucedemo.com/), site oficial 
 ## 🛠️ Tecnologias
 
 - *Python*
-- *Selenium WebDriver* — automação do navegador
+- *playwright* — automação do navegador
 - *Pytest* — execução e organização dos testes
 - *GitHub Actions* — roda os testes automaticamente a cada push
 
